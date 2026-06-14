@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="#{home.title}">BookStore</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body class="home-page">
+
+<!-- Navbar -->
+<nav class="navbar px-4 d-flex align-items-center justify-content-between">
+    <a class="navbar-brand" href="/">📚 BookStore</a>
+    <div class="d-flex align-items-center gap-2">
+        <a th:href="@{/(lang=en)}" class="btn btn-outline-light btn-sm" th:text="#{lang.en}">EN</a>
+        <a th:href="@{/(lang=ka)}" class="btn btn-outline-light btn-sm" th:text="#{lang.ka}">ქა</a>
+        <a href="/about" class="btn btn-outline-light btn-sm">About</a>
+        <a class="btn btn-success btn-sm" href="/add"
+           sec:authorize="hasRole('ADMIN')"
+           th:text="#{nav.addBook}">+ Add Book</a>
+        <form th:action="@{/logout}" method="post" sec:authorize="isAuthenticated()" class="mb-0">
+            <button type="submit" class="btn btn-outline-light btn-sm" th:text="#{nav.logout}">Logout</button>
+        </form>
+        <a href="/login" class="btn btn-outline-light btn-sm"
+           sec:authorize="!isAuthenticated()"
+           th:text="#{nav.login}">Login</a>
+    </div>
+</nav>
+
+<!-- Hero Banner -->
+<div class="home-hero">
+    <div class="home-hero-inner">
+        <p class="hero-eyebrow">✦ Your literary destination</p>
+        <h1 class="hero-headline">Discover Your<br><span class="hero-highlight">Next Great Read</span></h1>
+        <p class="hero-sub">Explore our curated collection of must-read books across programming, architecture, and beyond.</p>
+        <div class="hero-stats">
+            <div class="hero-stat"><strong th:text="${#lists.size(books)}">0</strong><span>Books</span></div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat"><strong>3</strong><span>Categories</span></div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat"><strong>★ 4.8</strong><span>Avg Rating</span></div>
+        </div>
+    </div>
+    <div class="home-hero-deco" aria-hidden="true">📚</div>
+</div>
+
+<!-- Section label -->
+<div class="container pt-4 pb-2 d-flex align-items-center justify-content-between">
+    <div class="section-label">
+        <span class="section-line"></span>
+        <span class="section-title">All Books</span>
+    </div>
+    <span class="books-count" th:text="${#lists.size(books)} + ' titles'">0 titles</span>
+</div>
+
+<!-- Book Grid -->
+<div class="container pb-5">
+    <div th:if="${#lists.isEmpty(books)}" class="empty-state">
+        <span class="empty-icon">📭</span>
+        <p th:text="#{home.noBooks}">No books available yet.</p>
+    </div>
+
+    <div class="home-grid">
+        <a th:each="b : ${books}" th:href="@{/books/{id}(id=${b.id})}" class="home-book-item">
+            <div class="home-book-cover">
+                <img th:if="${b.imageName != null and !b.imageName.isEmpty()}"
+                     th:src="@{/images/{img}(img=${b.imageName})}"
+                     th:alt="${b.title}" class="home-cover-img">
+                <div th:unless="${b.imageName != null and !b.imageName.isEmpty()}"
+                     class="home-cover-placeholder">📖</div>
+                <div class="home-cover-overlay">
+                    <span class="overlay-view">View Details →</span>
+                </div>
+            </div>
+            <div class="home-book-meta">
+                <span class="home-book-category" th:text="${b.category != null ? b.category.name : 'General'}">Category</span>
+                <h3 class="home-book-title" th:text="${b.title}">Book Title</h3>
+                <div class="home-book-price">
+                    <span class="price-amount" th:text="'$' + ${b.price}">$0.00</span>
+                </div>
+            </div>
+        </a>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <span>© 2026 BookStore · Built with Spring Boot</span>
+</footer>
+
+</body>
+</html>

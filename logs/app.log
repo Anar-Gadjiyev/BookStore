@@ -1,0 +1,98 @@
+2026-06-14T18:46:55.994+04:00  INFO 15796 --- [main] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.10 with PID 15796 (C:\Users\Lenovo\Desktop\BookStore\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\BookStore)
+2026-06-14T18:46:55.996+04:00 DEBUG 15796 --- [main] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-06-14T18:46:55.998+04:00  INFO 15796 --- [main] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T18:46:57.344+04:00  INFO 15796 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T18:46:57.414+04:00  INFO 15796 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 3 JPA repository interfaces.
+2026-06-14T18:46:58.597+04:00  INFO 15796 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T18:46:58.608+04:00  INFO 15796 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T18:46:58.609+04:00  INFO 15796 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-06-14T18:46:58.685+04:00  INFO 15796 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T18:46:58.686+04:00  INFO 15796 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2629 ms
+2026-06-14T18:46:58.906+04:00  INFO 15796 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T18:46:59.134+04:00  INFO 15796 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:bookdb user=SA
+2026-06-14T18:46:59.136+04:00  INFO 15796 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T18:46:59.146+04:00  INFO 15796 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:bookdb'
+2026-06-14T18:46:59.422+04:00  INFO 15796 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T18:46:59.491+04:00  INFO 15796 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-06-14T18:46:59.533+04:00  INFO 15796 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T18:46:59.792+04:00  INFO 15796 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T18:47:00.832+04:00  INFO 15796 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T18:47:00.898+04:00  INFO 15796 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T18:47:01.519+04:00  WARN 15796 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T18:47:01.688+04:00  INFO 15796 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-06-14T18:47:02.282+04:00  INFO 15796 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-06-14T18:47:02.386+04:00  INFO 15796 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2f29046b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2a1fce44, org.springframework.security.web.context.SecurityContextHolderFilter@46aa5294, org.springframework.security.web.header.HeaderWriterFilter@3647b274, org.springframework.web.filter.CorsFilter@48d6248d, org.springframework.security.web.csrf.CsrfFilter@4ce4c097, org.springframework.security.web.authentication.logout.LogoutFilter@3c2d4274, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@24e0bdb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@762e3836, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@17c7cc93, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6b5fdbd0, org.springframework.security.web.access.ExceptionTranslationFilter@7244b40e, org.springframework.security.web.access.intercept.AuthorizationFilter@4973dacf]
+2026-06-14T18:47:02.995+04:00  INFO 15796 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-06-14T18:47:03.007+04:00  INFO 15796 --- [main] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 7.678 seconds (process running for 8.496)
+2026-06-14T18:47:03.300+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 0
+2026-06-14T18:47:29.808+04:00  INFO 15796 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T18:47:29.808+04:00  INFO 15796 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T18:47:29.809+04:00  INFO 15796 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-14T18:47:29.828+04:00  WARN 15796 --- [http-nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-14T18:47:29.839+04:00  WARN 15796 --- [http-nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-14T18:48:03.306+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:49:03.316+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:50:03.328+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:51:03.335+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:52:03.342+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:53:03.358+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:54:03.369+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:55:03.386+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:56:03.397+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:57:03.416+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:58:03.422+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T18:59:03.434+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:00:03.449+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:01:03.454+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:02:03.457+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:03:03.464+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:04:03.471+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:05:03.480+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:06:03.482+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:07:03.492+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:08:03.501+04:00  INFO 15796 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:08:07.572+04:00  INFO 15796 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T19:08:07.583+04:00  INFO 15796 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-14T19:08:07.593+04:00  INFO 15796 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-14T19:25:36.917+04:00  INFO 10460 --- [main] com.bookstore.BookstoreApplication       : Starting BookstoreApplication using Java 21.0.10 with PID 10460 (C:\Users\Lenovo\Desktop\BookStore\target\classes started by Lenovo in C:\Users\Lenovo\Desktop\BookStore)
+2026-06-14T19:25:36.919+04:00 DEBUG 10460 --- [main] com.bookstore.BookstoreApplication       : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-06-14T19:25:36.920+04:00  INFO 10460 --- [main] com.bookstore.BookstoreApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-14T19:25:38.004+04:00  INFO 10460 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-14T19:25:38.061+04:00  INFO 10460 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 3 JPA repository interfaces.
+2026-06-14T19:25:39.039+04:00  INFO 10460 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-14T19:25:39.048+04:00  INFO 10460 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-14T19:25:39.049+04:00  INFO 10460 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-06-14T19:25:39.106+04:00  INFO 10460 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-14T19:25:39.106+04:00  INFO 10460 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2135 ms
+2026-06-14T19:25:39.269+04:00  INFO 10460 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-14T19:25:39.503+04:00  INFO 10460 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:bookdb user=SA
+2026-06-14T19:25:39.505+04:00  INFO 10460 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-14T19:25:39.515+04:00  INFO 10460 --- [main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:bookdb'
+2026-06-14T19:25:39.779+04:00  INFO 10460 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-14T19:25:39.845+04:00  INFO 10460 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-06-14T19:25:39.882+04:00  INFO 10460 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-14T19:25:40.125+04:00  INFO 10460 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-14T19:25:41.077+04:00  INFO 10460 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-14T19:25:41.141+04:00  INFO 10460 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-14T19:25:41.765+04:00  WARN 10460 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-14T19:25:41.925+04:00  INFO 10460 --- [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-06-14T19:25:42.395+04:00  INFO 10460 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoint(s) beneath base path '/actuator'
+2026-06-14T19:25:42.495+04:00  INFO 10460 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@14501070, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4f7a2262, org.springframework.security.web.context.SecurityContextHolderFilter@4b2ca159, org.springframework.security.web.header.HeaderWriterFilter@64f34c91, org.springframework.web.filter.CorsFilter@4a577b99, org.springframework.security.web.csrf.CsrfFilter@f61f06e, org.springframework.security.web.authentication.logout.LogoutFilter@4fb1bffd, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@227ae4e4, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3eb4fdd5, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@63236968, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@440309c5, org.springframework.security.web.access.ExceptionTranslationFilter@2ce7d43, org.springframework.security.web.access.intercept.AuthorizationFilter@1400984b]
+2026-06-14T19:25:43.155+04:00  INFO 10460 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-06-14T19:25:43.170+04:00  INFO 10460 --- [main] com.bookstore.BookstoreApplication       : Started BookstoreApplication in 6.894 seconds (process running for 7.488)
+2026-06-14T19:25:43.477+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 0
+2026-06-14T19:26:00.233+04:00  INFO 10460 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-14T19:26:00.234+04:00  INFO 10460 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-14T19:26:00.235+04:00  INFO 10460 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-14T19:26:00.255+04:00  WARN 10460 --- [http-nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-14T19:26:00.266+04:00  WARN 10460 --- [http-nio-8080-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-14T19:26:43.492+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:27:43.505+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:28:43.511+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:29:43.524+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:30:43.527+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:31:43.532+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:32:43.547+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:33:43.555+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:34:43.558+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
+2026-06-14T19:35:43.566+04:00  INFO 10460 --- [scheduling-1] c.b.scheduled.BookReportScheduler        : [SCHEDULER] Total books in store: 8
